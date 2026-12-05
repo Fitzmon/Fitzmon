@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **Fitzmon/Fitzmon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,22 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<h3 align="center">✨HOWDY, I'm Hui✨</h3>
+
+<p align="center">
+  GISer •
+  Urban Flâneur & Enthusiast •
+  Ailurophile •
+  Foodie
+</p>
+
+---
+Dear fellow humans, welcome to my page!
+
+- I'm currently working on my GitHub Pages site.
+- I'm currently learning Python and RESTful API.
+
+
+
+
+
