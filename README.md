@@ -24,8 +24,13 @@ Here are some ideas to get you started:
 ---
 Dear fellow humans, welcome to my page!
 
-- I'm currently working on my GitHub Pages site.
-- I'm currently learning Python and RESTful API.
+- 📍 I'm currently living in Charlotte, NC
+- 🚧 I'm currently working on my GitHub Pages site
+- 📚 I'm currently learning Python and RESTful API
+
+---
+- 🙆‍♀️ Pronouns: She/her/hers
+- 💗 Interests: Cooking
 
 
 
